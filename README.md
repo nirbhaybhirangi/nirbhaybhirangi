@@ -26,7 +26,7 @@ Projects are added here as each one is released. Every repo includes tests, CI a
 
 | Project | What it does | Stack |
 |---------|--------------|-------|
-| *Coming first:* `requirements-rag-agent` | Turns scanned and unstructured documents into structured software requirements | Python · OCR · FAISS · RAG · LLMs |
+| [classroom-guardian](https://github.com/nirbhaybhirangi/classroom-guardian) | Real-time detection of crowding, falls, fights, fire and noise in classrooms, with bbox-aware data augmentation (GIJET 2024) | Python · YOLOv8 · OpenCV · SQLite |
 
 ### Publications
 
