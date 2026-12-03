@@ -1,13 +1,16 @@
 ## Nirbhay Bhirangi
 
-AI Engineering Intern at **Gravas** · B.Tech Information Technology, **Vishwakarma Institute of Technology, Pune** ('27)
+AI / ML Engineer · B.Tech Information Technology, **Vishwakarma Institute of Technology, Pune** ('27)
 
 I build applied AI systems: LLM agents and retrieval pipelines, and computer vision for real-world monitoring. I also handle the engineering that makes them dependable, such as APIs, tests and reproducible setups. I'm a co-author of three published papers in machine learning and computer vision.
 
-### What I'm working on
+### Experience
 
-- **At Gravas:** AI agents and retrieval workflows built on Model Context Protocol (MCP) servers and LLM APIs, plus trading-system integrations with broker APIs.
-- **Here:** open-source implementations of my published research projects, plus personal projects in LLM tooling, trading systems and C++ geometry processing. Every repo has tests, CI and a runnable demo.
+- **AI Engineering Intern, Gravas (2026):** built AI agents and retrieval workflows on Model Context Protocol (MCP) servers and LLM APIs, and integrated trading systems with broker APIs.
+
+### On GitHub
+
+Open-source implementations of my published research projects, plus personal projects in LLM tooling, trading systems and C++ geometry processing. Every repo has tests, CI and a runnable demo.
 
 ### Timeline
 
@@ -17,7 +20,7 @@ I build applied AI systems: LLM agents and retrieval pipelines, and computer vis
 | 2024 | **Classroom Guardian**: real-time detection of unusual classroom activity (YOLOv8, OpenCV). Published in GIJET, June 2024 |
 | 2025 | **Construction progress monitoring**: hybrid framework combining CNN stage classification, YOLOv8 and rule-based image comparison. AITC 2025, published in GIJET, June 2025 |
 | 2025 | **SocialScope**: semantic event retrieval with Sentence-BERT, FAISS and sentiment-aware ranking. NCCT 2025, published in GIJET, 2026 |
-| Jun 2026 – present | AI Engineering Intern, Gravas |
+| 2026 | AI Engineering Intern, Gravas |
 | 2026 | Open-source rebuilds of my research projects (below) |
 
 ### Projects
