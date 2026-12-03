@@ -7,7 +7,7 @@ I build applied AI systems: LLM agents and retrieval pipelines, and computer vis
 ### What I'm working on
 
 - **At Gravas:** AI agents and retrieval workflows built on Model Context Protocol (MCP) servers and LLM APIs, plus trading-system integrations with broker APIs.
-- **Here:** rebuilding my published research projects as clean open-source implementations with tests, CI and runnable demos, published one at a time.
+- **Here:** open-source implementations of my published research projects, plus personal projects in LLM tooling, trading systems and C++ geometry processing. Every repo has tests, CI and a runnable demo.
 
 ### Timeline
 
@@ -22,10 +22,14 @@ I build applied AI systems: LLM agents and retrieval pipelines, and computer vis
 
 ### Projects
 
-Projects are added here as each one is released. Every repo includes tests, CI and a demo you can run locally.
+Every repo includes tests, CI and a demo you can run locally without API keys.
 
 | Project | What it does | Stack |
 |---------|--------------|-------|
+| [requirements-rag-agent](https://github.com/nirbhaybhirangi/requirements-rag-agent) | Turns scanned and unstructured documents into structured, traceable software requirements: OCR with OpenCV preprocessing, hybrid retrieval and pluggable LLM providers | Python · Tesseract · FAISS · RAG · LLMs · FastAPI |
+| [market-data-mcp](https://github.com/nirbhaybhirangi/market-data-mcp) | MCP server that gives LLM agents market data, technical indicators, backtesting and guarded paper trading | Python · MCP · LLM agents |
+| [trading-backtester](https://github.com/nirbhaybhirangi/trading-backtester) | Event-driven backtesting engine with realistic fills, commission and slippage models, walk-forward analysis and an Alpaca paper-trading adapter | Python · pandas · Alpaca API |
+| [meshkit](https://github.com/nirbhaybhirangi/meshkit) | C++17 triangle-mesh library and CLI: half-edge structure, OBJ/STL I/O, QEM simplification, Taubin smoothing, topology checks | C++17 · CMake · GoogleTest · pybind11 |
 | [socialscope](https://github.com/nirbhaybhirangi/socialscope) | Real-time semantic event retrieval over social media with sentiment-aware ranking and event clustering (GIJET 2026) | Python · Sentence-BERT · FAISS · FastAPI · Streamlit |
 | [construction-progress-tracker](https://github.com/nirbhaybhirangi/construction-progress-tracker) | First working implementation of our construction-monitoring framework: image validation, rule-based comparison (ORB, SSIM), CNN stage classification and YOLOv8 (GIJET 2025) | Python · OpenCV · PyTorch · YOLOv8 · Django |
 | [classroom-guardian](https://github.com/nirbhaybhirangi/classroom-guardian) | Real-time detection of crowding, falls, fights, fire and noise in classrooms, with bbox-aware data augmentation (GIJET 2024) | Python · YOLOv8 · OpenCV · SQLite |
