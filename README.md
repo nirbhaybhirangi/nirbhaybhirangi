@@ -26,6 +26,7 @@ Projects are added here as each one is released. Every repo includes tests, CI a
 
 | Project | What it does | Stack |
 |---------|--------------|-------|
+| [construction-progress-tracker](https://github.com/nirbhaybhirangi/construction-progress-tracker) | First working implementation of our construction-monitoring framework: image validation, rule-based comparison (ORB, SSIM), CNN stage classification and YOLOv8 (GIJET 2025) | Python · OpenCV · PyTorch · YOLOv8 · Django |
 | [classroom-guardian](https://github.com/nirbhaybhirangi/classroom-guardian) | Real-time detection of crowding, falls, fights, fire and noise in classrooms, with bbox-aware data augmentation (GIJET 2024) | Python · YOLOv8 · OpenCV · SQLite |
 
 ### Publications
